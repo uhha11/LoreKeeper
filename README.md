@@ -59,7 +59,7 @@ LoreKeeper는 소설 작가와 편집자를 위한 **설정 일치성 검증 AI 
 ### 1. 프로젝트 클론 및 패키지 설치
 
 ```bash
-git clone https://github.com/your-username/LoreKeeper.git
+git clone https://github.com/uhha11/LoreKeeper.git
 cd LoreKeeper
 pip install -r requirements.txt
 ```
